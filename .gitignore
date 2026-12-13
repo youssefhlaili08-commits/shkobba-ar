@@ -38,3 +38,6 @@ publish.bat
 publish_log.txt
 Assets/Editor/TempGitPublish.cs
 Assets/Editor/TempGitPublish.cs.meta
+
+# Vuforia runtime cache
+/QCAR/
